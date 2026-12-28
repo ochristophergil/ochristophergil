@@ -1,16 +1,18 @@
-## Hi there 👋
+# Christopher Gil
 
-<!--
-**ochristophergil/ochristophergil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Diretor de Gestão da Meridia Capital, gestora com R$ 3,9 bilhões sob gestão, e especialista nos mercados brasileiro e americano.
 
-Here are some ideas to get you started:
+## O que faço
+- Gestão de fundos de investimento e acompanhamento das carteiras
+- Análise de créditos, garantias e titularidade de ativos
+- Recuperação de crédito
+- Estruturação de operações e de novos fundos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que você encontra aqui
+Teses de investimento testadas em Python e Google Colab, com o código aberto para rodar, conferir e criticar. Cada estudo parte de uma hipótese, passa por teste com dados históricos e mostra também onde falha.
+
+**Comece por aqui:** [teses-quantitativas](https://github.com/ochristophergil/teses-quantitativas)
+
+Achou um erro ou tem uma crítica? Abra uma issue no repositório.
+
+*Conteúdo pessoal e educacional. Não representa a opinião da Meridia Capital e não é oferta nem recomendação de investimento. Resultados passados não garantem resultados futuros.*
